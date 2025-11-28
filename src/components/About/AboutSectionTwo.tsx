@@ -52,13 +52,6 @@ const AboutSectionTwo = () => {
               data-wow-delay=".15s"
             >
               <Image
-                src="/images/about/about-image-2.svg"
-                alt="Summetra creative illustration"
-                fill
-                className="drop-shadow-three dark:hidden dark:drop-shadow-none"
-                priority
-              />
-              <Image
                 src="/images/about/about-image-2-dark.png"
                 alt="Summetra creative illustration (dark)"
                 fill

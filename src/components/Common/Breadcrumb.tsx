@@ -27,7 +27,7 @@ const Breadcrumb = ({ pageName, description, left, right }: BreadcrumbProps) => 
           </nav>
 
           {/* title */}
-          <h1 className="mb-2 text-3xl font-extrabold text-white sm:text-4xl">
+          <h1 className="mb-0 text-3xl font-extrabold text-white sm:text-4xl">
             {pageName}
           </h1>
 
@@ -40,7 +40,7 @@ const Breadcrumb = ({ pageName, description, left, right }: BreadcrumbProps) => 
 
           {/* two-column layout (render only if left/right exist) */}
           {(left || right) && (
-            <div className="grid gap-10 md:grid-cols-2">
+            <div className="mt-6 grid gap-10 md:grid-cols-2">
               <div
                 className="text-base leading-relaxed text-body-color space-y-6
                            [&_h3]:text-white [&_h3]:font-bold [&_h3]:text-lg
